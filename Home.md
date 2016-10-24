@@ -50,7 +50,9 @@ from `lldb_private::ListLogCategories()`
  "  verbose - enable verbose logging\n"
  "  watch - log watchpoint related activities\n"
 ```
-Device info:
+
+# Device info
+
 https://github.com/imkira/mobiledevice
 
 ```
