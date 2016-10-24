@@ -10,6 +10,15 @@ def connect_command(debugger, command, result, internal_dict):
     dbg.EnableLog('lldb', ['state', 'object', 'dyld'])
 ```
 
+Also:
+```C
+/*
+ * Startup script passed to lldb.
+ * To see how xcode interacts with lldb, put this into .lldbinit:
+ * log enable -v -f /Users/vargaz/lldb.log lldb all
+ * log enable -v -f /Users/vargaz/gdb-remote.log gdb-remote all
+ */
+```
 from `lldb_private::ListLogCategories()`
 ```
 "Logging categories for 'lldb':\n"
