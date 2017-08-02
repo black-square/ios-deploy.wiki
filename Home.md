@@ -56,7 +56,7 @@ from `lldb_private::ListLogCategories()`
 https://github.com/imkira/mobiledevice
 
 ```
-mobiledevice list_device_props | xargs -L1 mobiledevice get_device_prop
+mobiledevice list_device_props | xargs -t -L1 mobiledevice get_device_prop
 ```
 
 # Usage of MobileDevice framework
