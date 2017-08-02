@@ -58,6 +58,7 @@ https://github.com/imkira/mobiledevice
 ```
 mobiledevice list_device_props | xargs -t -L1 mobiledevice get_device_prop
 ```
+https://github.com/samdmarshall/iOS-Internals/blob/master/lockbot/lockbot/lockdown_keys.h
 
 # Usage of MobileDevice framework
 https://github.com/mountainstorm/MobileDevice
