@@ -64,4 +64,4 @@ https://github.com/mountainstorm/MobileDevice
 
 #All values of AMDeviceCopyValue
 https://github.com/imkira/mobiledevice
-mobiledevice list_device_props
+`mobiledevice list_device_props`
